@@ -1,0 +1,8 @@
+{
+  "$schema": "https://raw.githubusercontent.com/shdwmtr/millennium/main/src/sys/plugin-schema.json",
+  "name": "ps5-theme-fix",
+  "common_name": "PS5 Theme Auto-Fix",
+  "description": "Auto-runs PS5 theme runtime and layout fixes",
+  "version": "1.0.0",
+  "useBackend": false
+}
